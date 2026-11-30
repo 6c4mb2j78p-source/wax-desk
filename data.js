@@ -1,136 +1,88 @@
-// Weekly stock & options research snapshot.
-// Source: Bigdata.com quant data, analyst ratings, earnings (Notion Stock & Options Scout agent blocked by Business plan entitlement), week of 2026-11-25.
+// Weekly card market research snapshot.
+// Source: Public comps from TCGplayer, eBay sold, SetPulls, PokeInvest, SlabPing (Notion Card Market Scout agent blocked by Business plan entitlement).
 // No card-ledger repo exists; written to 6c4mb2j78p-source/wax-desk as the fallback data file.
 // Replaces the prior week's data.
-// Prices as of 2026-11-24 close. Research only, not advice. Verify live quotes and options chains.
+// Prices as of ~2026-11-30. Research only, not advice. Verify live sold listings.
 
-export const researchWeek = "2026-11-25";
-export const asOf = "2026-11-25";
+export const researchWeek = "2026-11-30";
+export const asOf = "2026-11-30";
 
-export const stockOptionsRows = [
+export const cardMarketRows = [
   {
-    ticker: "AMD",
-    type: "STOCK",
-    price: "413.27",
-    quantMetrics: "Price -8.9% 1D, high vol, upside ~60% to median target",
-    analystRating: "Strong Buy consensus, target 661.52",
-    earningsDate: "2026-11-03 (recent beat +7%)",
-    thesis: "AI chip demand recovery, strong relative upside vs peers after selloff",
-    risk: "High beta, competition from NVDA, execution on MI series",
-    allocationSuggestion: "4-6%"
+    card: "30th Celebration Elite Trainer Box (standard)",
+    type: "SEALED",
+    lastSoldPrice: "118-130",
+    soldDate: "2026-11-27/29",
+    source: "eBay sold / TCGplayer market",
+    psa10Population: "N/A",
+    populationTrend: "N/A",
+    priceTrend6mo: "Down from Sept peak ~$180-200; stabilizing ~$115-125 TCGplayer",
+    notes: "High volume sales; 2.3x MSRP; supply increasing with restocks"
   },
   {
-    ticker: "AVGO",
-    type: "STOCK",
-    price: "301.08",
-    quantMetrics: "-4% 1D, solid upside ~70% to target",
-    analystRating: "Buy, target 512.67",
-    earningsDate: "2026-09-02 (recent)",
-    thesis: "Custom AI ASICs and software stack strength, diversified semis",
-    risk: "Customer concentration, valuation",
-    allocationSuggestion: "5-7%"
+    card: "30th Celebration Pokémon Center ETB",
+    type: "SEALED",
+    lastSoldPrice: "140-280",
+    soldDate: "2026-11",
+    source: "eBay / TCGplayer",
+    psa10Population: "N/A",
+    populationTrend: "N/A",
+    priceTrend6mo: "Down from early $300+ levels",
+    notes: "Premium over standard; still elevated but softening"
   },
   {
-    ticker: "NVDA",
-    type: "STOCK",
-    price: "155.38",
-    quantMetrics: "-5.9% 1D post-earnings, high volume, ~68% to target",
-    analystRating: "Buy, target 261.09",
-    earningsDate: "2026-11-17 (beat +7.6%)",
-    thesis: "Dominant AI GPU leader, continued data center growth",
-    risk: "Competition, high expectations, regulatory",
-    allocationSuggestion: "6-8%"
+    card: "Gengar ex 154/128 SIR",
+    type: "SINGLE",
+    lastSoldPrice: "PSA10 ~350-540 / raw ~50-56",
+    soldDate: "2026-11",
+    source: "eBay sold / SlabPing",
+    psa10Population: "~1461",
+    populationTrend: "Rapidly rising (high gem rate ~75%)",
+    priceTrend6mo: "Down significantly from launch peaks",
+    notes: "Oversupplied PSA 10s; population growing fast"
   },
   {
-    ticker: "META",
-    type: "STOCK",
-    price: "589.82",
-    quantMetrics: "-1.3% 1D, ~41% upside to target",
-    analystRating: "Buy, target 832.92",
-    earningsDate: "2026-10-21 (strong beat +13%)",
-    thesis: "Ad recovery, AI efficiency, Reality Labs optionality",
-    risk: "Regulatory, capex, user growth slowdown",
-    allocationSuggestion: "4-6%"
+    card: "Mew ex 152/128 SIR",
+    type: "SINGLE",
+    lastSoldPrice: "PSA10 ~310-505 / raw ~60-82",
+    soldDate: "2026-11",
+    source: "eBay sold / UltraBall",
+    psa10Population: "~1962",
+    populationTrend: "Rapidly rising (gem rate ~81%)",
+    priceTrend6mo: "Down from early highs",
+    notes: "High volume graded; prices under pressure from supply"
   },
   {
-    ticker: "MSFT",
-    type: "STOCK",
-    price: "496.13",
-    quantMetrics: "+0.7% 1D, stable, ~24% upside",
-    analystRating: "Strong Buy, target 617.36",
-    earningsDate: "2026-10-28 (beat)",
-    thesis: "Azure AI leadership, cloud + software moat",
-    risk: "Competition from GOOGL/AMZN, valuation",
-    allocationSuggestion: "5-7%"
+    card: "Charizard Classic Collection #4",
+    type: "SINGLE",
+    lastSoldPrice: "PSA10 ~600 / raw ~105-120",
+    soldDate: "2026-11",
+    source: "eBay / PokeInvest",
+    psa10Population: "~322",
+    populationTrend: "Rising but lower than SIRs",
+    priceTrend6mo: "Relatively resilient vs other chase cards",
+    notes: "Lower pop among top chase; better hold"
   },
   {
-    ticker: "PLTR",
-    type: "STOCK",
-    price: "161.18",
-    quantMetrics: "+1.1% 1D, high growth, ~39% upside",
-    analystRating: "Buy, target 224.35",
-    earningsDate: "2026-11-02 (beat +8%)",
-    thesis: "Commercial + gov AI software momentum",
-    risk: "High valuation, concentrated customers, volatility",
-    allocationSuggestion: "2-4%"
-  },
-  {
-    ticker: "TSLA",
-    type: "OPTIONS",
-    price: "384.68",
-    quantMetrics: "High beta, IV elevated around events",
-    analystRating: "Hold/Buy mixed, target 453",
-    earningsDate: "2026-10-21 (beat)",
-    thesis: "Call debit spreads or short puts for defined risk on autonomy/AI narrative",
-    risk: "Extreme volatility, execution risk, regulatory",
-    allocationSuggestion: "1-2% (options notional)"
-  },
-  {
-    ticker: "NVDA",
-    type: "OPTIONS",
-    price: "155.38",
-    quantMetrics: "High options volume, post-earnings IV crush potential",
-    analystRating: "Buy",
-    earningsDate: "2026-11-17",
-    thesis: "Bull put spreads or covered calls for premium income",
-    risk: "Gap risk, high gamma",
-    allocationSuggestion: "1-3%"
-  },
-  {
-    ticker: "AMZN",
-    type: "STOCK",
-    price: "252.29",
-    quantMetrics: "-1.2% 1D, ~30% upside",
-    analystRating: "Buy, target 327.90",
-    earningsDate: "2026-10-29 (miss)",
-    thesis: "AWS growth + retail efficiency, AI investments",
-    risk: "Margin pressure, competition",
-    allocationSuggestion: "4-5%"
-  },
-  {
-    ticker: "GOOGL",
-    type: "STOCK",
-    price: "279.05",
-    quantMetrics: "-1.1% 1D, ~44% upside despite recent miss",
-    analystRating: "Buy, target 402.77",
-    earningsDate: "2026-10-28 (miss)",
-    thesis: "Search + YouTube + Cloud AI leadership",
-    risk: "Regulatory antitrust, AI search disruption",
-    allocationSuggestion: "4-6%"
+    card: "Lugia Classic Collection #149",
+    type: "SINGLE",
+    lastSoldPrice: "PSA10 ~400-565 / raw ~115",
+    soldDate: "2026-11",
+    source: "eBay / PokeInvest",
+    psa10Population: "~3906",
+    populationTrend: "Very high and rising (gem ~88%)",
+    priceTrend6mo: "Down from extreme early sales",
+    notes: "Heavily graded; oversupplied relative to demand"
   }
 ];
 
 export const pipeReport = [
-  "AMD / STOCK / 413.27 / -8.9% 1D high vol ~60% upside / Strong Buy target 661 / 2026-11-03 / AI chip recovery / High beta competition / 4-6%",
-  "AVGO / STOCK / 301.08 / -4% 1D ~70% upside / Buy target 513 / 2026-09-02 / Custom AI ASICs / Customer concentration / 5-7%",
-  "NVDA / STOCK / 155.38 / -5.9% 1D post-earn ~68% upside / Buy target 261 / 2026-11-17 / AI GPU leader / Competition expectations / 6-8%",
-  "META / STOCK / 589.82 / -1.3% ~41% upside / Buy target 833 / 2026-10-21 / Ad+AI efficiency / Regulatory capex / 4-6%",
-  "MSFT / STOCK / 496.13 / +0.7% ~24% upside / Strong Buy target 617 / 2026-10-28 / Azure AI moat / Competition / 5-7%",
-  "PLTR / STOCK / 161.18 / +1.1% high growth ~39% / Buy target 224 / 2026-11-02 / AI software momentum / Valuation volatility / 2-4%",
-  "TSLA / OPTIONS / 384.68 / High beta elevated IV / Mixed target 453 / 2026-10-21 / Defined risk spreads on AI narrative / Extreme vol / 1-2%",
-  "NVDA / OPTIONS / 155.38 / High vol IV crush / Buy / 2026-11-17 / Premium selling spreads / Gap gamma / 1-3%",
-  "AMZN / STOCK / 252.29 / -1.2% ~30% upside / Buy target 328 / 2026-10-29 / AWS+retail / Margin competition / 4-5%",
-  "GOOGL / STOCK / 279.05 / -1.1% ~44% upside / Buy target 403 / 2026-10-28 / Search Cloud AI / Antitrust / 4-6%"
+  "30th Celebration Elite Trainer Box (standard) / SEALED / 118-130 / 2026-11-27/29 / eBay sold / TCGplayer market / N/A / N/A / Down from Sept peak ~$180-200; stabilizing ~$115-125 TCGplayer / High volume sales; 2.3x MSRP; supply increasing with restocks",
+  "30th Celebration Pokémon Center ETB / SEALED / 140-280 / 2026-11 / eBay / TCGplayer / N/A / N/A / Down from early $300+ levels / Premium over standard; still elevated but softening",
+  "Gengar ex 154/128 SIR / SINGLE / PSA10 ~350-540 / raw ~50-56 / 2026-11 / eBay sold / SlabPing / ~1461 / Rapidly rising (high gem rate ~75%) / Down significantly from launch peaks / Oversupplied PSA 10s; population growing fast",
+  "Mew ex 152/128 SIR / SINGLE / PSA10 ~310-505 / raw ~60-82 / 2026-11 / eBay sold / UltraBall / ~1962 / Rapidly rising (gem rate ~81%) / Down from early highs / High volume graded; prices under pressure from supply",
+  "Charizard Classic Collection #4 / SINGLE / PSA10 ~600 / raw ~105-120 / 2026-11 / eBay / PokeInvest / ~322 / Rising but lower than SIRs / Relatively resilient vs other chase cards / Lower pop among top chase; better hold",
+  "Lugia Classic Collection #149 / SINGLE / PSA10 ~400-565 / raw ~115 / 2026-11 / eBay / PokeInvest / ~3906 / Very high and rising (gem ~88%) / Down from extreme early sales / Heavily graded; oversupplied relative to demand"
 ];
 
-// SUMMARY: Strongest stock candidates AMD, AVGO, NVDA on AI upside; riskiest options TSLA and NVDA due to volatility.
+// SUMMARY: Classic Collection Charizard relatively resilient; 30th Celebration SIRs and high-pop PSA 10s (Lugia, Mew, Gengar) oversupplied and softening; standard ETBs stabilizing near $115-125.
