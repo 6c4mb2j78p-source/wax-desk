@@ -1,112 +1,65 @@
-// Weekly stock & options research snapshot.
-// Source: Public analyst ratings, earnings calendars, quant proxies from TipRanks, Seeking Alpha, web sources (Notion Stock & Options Scout agent blocked by Business plan entitlement).
+// Weekly card market research snapshot.
+// Source: TCGplayer market, eBay sold comps, PSA population reports (PokeInvest, GemRate, UltraBall), market indexes (CardTrack, Double Holo, PokeSignal).
+// Card Market Scout agent (Notion) blocked by Business plan entitlement; research performed directly.
 // No card-ledger repo exists; written to 6c4mb2j78p-source/wax-desk as the fallback data file.
 // Replaces the prior week's data.
-// Prices as of ~2026-12-01/02. Research only, not advice. Verify live data.
+// Prices as of ~2026-12-05/07. Research only, not advice. Verify live data.
 
-export const researchWeek = "2026-12-02";
-export const asOf = "2026-12-02";
+export const researchWeek = "2026-12-07";
+export const asOf = "2026-12-07";
 
-export const stockOptionsRows = [
+export const cardMarketRows = [
   {
-    ticker: "ONDS",
-    type: "STOCK",
-    price: "~4.31",
-    quantMetrics: "Strong revenue growth 1558% YoY Q3; backlog $835M",
-    analystRating: "Strong Buy (9 Buys)",
-    earningsDate: "N/A recent beat",
-    thesis: "Autonomous systems / defense tech with massive analyst upside ~290%",
-    risk: "Small-cap volatility, execution risk",
-    allocationSuggestion: "1-2% speculative"
+    card: "Pokémon 30th Celebration Elite Trainer Box (standard)",
+    type: "SEALED",
+    lastSoldPrice: "$100-116 (recent eBay auction/BIN median ~$110-116)",
+    soldDate: "2026-12-05",
+    source: "eBay sold / TCGplayer market ~$118-120",
+    psa10Population: "N/A (sealed)",
+    populationTrend: "N/A",
+    priceTrend6mo: "Down from launch highs ~$180+ (Sep) to low ~$99 (Nov), stabilized ~$110-120",
+    notes: "High sales volume (thousands/month). Still ~2.3x MSRP $49.99. Hold if near floor ~$90-100."
   },
   {
-    ticker: "APLD",
-    type: "STOCK",
-    price: "~15.29",
-    quantMetrics: "AI data center power play; high growth",
-    analystRating: "Strong Buy",
-    earningsDate: "N/A",
-    thesis: "AI infrastructure demand; ~217% upside to avg PT",
-    risk: "Capital intensive, dilution risk",
-    allocationSuggestion: "1-2%"
+    card: "30th Celebration Mew ex / RGB Mew chase singles (raw/PSA 10)",
+    type: "SINGLE",
+    lastSoldPrice: "Raw ~$80-3200+ depending on variant; PSA 10 medians $300-7000+ early data",
+    soldDate: "2026-12-04/05",
+    source: "TCGplayer / eBay / PokeInvest",
+    psa10Population: "Thousands (e.g. Mew ex 152 ~2000+ PSA 10s; set total 30k+ graded)",
+    populationTrend: "Rapidly rising (hundreds of % MoM growth in grading)",
+    priceTrend6mo: "Sharp decline from launch peaks; raw and graded cooling as supply increases",
+    notes: "High gem rates 75-85%+. Oversupplied relative to demand; prices falling."
   },
   {
-    ticker: "SNDK",
-    type: "STOCK",
-    price: "~93.87",
-    quantMetrics: "NAND/SSD for AI data centers; high YTD",
-    analystRating: "Strong Buy",
-    earningsDate: "N/A",
-    thesis: "AI storage demand; ~195% upside",
-    risk: "Cyclical memory sector",
-    allocationSuggestion: "2%"
+    card: "Vintage WOTC-era singles (e.g. Jungle/Fossil/Neo chase)",
+    type: "SINGLE",
+    lastSoldPrice: "Varies widely; strong relative performance",
+    soldDate: "Ongoing",
+    source: "Market indexes / TCGplayer",
+    psa10Population: "Lower and more stable than modern",
+    populationTrend: "Stable / slower growth",
+    priceTrend6mo: "+15%+ average for WOTC sets; holding better than modern (-20%+)",
+    notes: "Appreciating relative to modern. Scarce PSA 10s preferred."
   },
   {
-    ticker: "NVDA",
-    type: "STOCK",
-    price: "~156.67",
-    quantMetrics: "Dominant AI GPU; recent beat",
-    analystRating: "Strong Buy (79 analysts)",
-    earningsDate: "Recent Q3",
-    thesis: "Core AI beneficiary; still ~95% upside to PT",
-    risk: "Valuation, competition, macro",
-    allocationSuggestion: "5-10% core"
-  },
-  {
-    ticker: "MU",
-    type: "STOCK",
-    price: "N/A",
-    quantMetrics: "Quant Strong Buy 4.99",
-    analystRating: "Strong Buy",
-    earningsDate: "Upcoming",
-    thesis: "Memory cycle recovery for AI",
-    risk: "Cyclical",
-    allocationSuggestion: "2-3%"
-  },
-  {
-    ticker: "CRM",
-    type: "OPTIONS",
-    price: "N/A",
-    quantMetrics: "Implied move ~10.7% this week",
-    analystRating: "N/A",
-    earningsDate: "2026-12-02",
-    thesis: "Earnings vol play; consider defined risk spreads",
-    risk: "IV crush post-earnings",
-    allocationSuggestion: "0.5% risk"
-  },
-  {
-    ticker: "SNOW",
-    type: "OPTIONS",
-    price: "N/A",
-    quantMetrics: "Implied move ~14.5%",
-    analystRating: "N/A",
-    earningsDate: "2026-12-02",
-    thesis: "High expected move; directional or vol trade",
-    risk: "Large move risk, IV crush",
-    allocationSuggestion: "0.5%"
-  },
-  {
-    ticker: "AMD",
-    type: "STOCK",
-    price: "N/A",
-    quantMetrics: "Quant Strong Buy",
-    analystRating: "Strong Buy",
-    earningsDate: "N/A",
-    thesis: "AI competitor to NVDA",
-    risk: "Competition",
-    allocationSuggestion: "2-3%"
+    card: "Modern sealed (post-2020, e.g. 30th Celebration products)",
+    type: "SEALED",
+    lastSoldPrice: "ETB ~$110-120; other products mixed",
+    soldDate: "2026-12",
+    source: "TCGplayer / eBay",
+    psa10Population: "N/A",
+    populationTrend: "N/A",
+    priceTrend6mo: "Down from peaks; modern sealed indexes -4% to -10% recently",
+    notes: "Oversupplied due to high print runs. Prefer vintage or mid-era."
   }
 ];
 
 export const pipeReport = [
-  "ONDS / STOCK / ~4.31 / Strong revenue growth 1558% YoY Q3; backlog $835M / Strong Buy (9 Buys) / N/A recent beat / Autonomous systems / defense tech with massive analyst upside ~290% / Small-cap volatility, execution risk / 1-2% speculative",
-  "APLD / STOCK / ~15.29 / AI data center power play; high growth / Strong Buy / N/A / AI infrastructure demand; ~217% upside to avg PT / Capital intensive, dilution risk / 1-2%",
-  "SNDK / STOCK / ~93.87 / NAND/SSD for AI data centers; high YTD / Strong Buy / N/A / AI storage demand; ~195% upside / Cyclical memory sector / 2%",
-  "NVDA / STOCK / ~156.67 / Dominant AI GPU; recent beat / Strong Buy (79 analysts) / Recent Q3 / Core AI beneficiary; still ~95% upside to PT / Valuation, competition, macro / 5-10% core",
-  "MU / STOCK / N/A / Quant Strong Buy 4.99 / Strong Buy / Upcoming / Memory cycle recovery for AI / Cyclical / 2-3%",
-  "CRM / OPTIONS / N/A / Implied move ~10.7% this week / N/A / 2026-12-02 / Earnings vol play; consider defined risk spreads / IV crush post-earnings / 0.5% risk",
-  "SNOW / OPTIONS / N/A / Implied move ~14.5% / N/A / 2026-12-02 / High expected move; directional or vol trade / Large move risk, IV crush / 0.5%",
-  "AMD / STOCK / N/A / Quant Strong Buy / Strong Buy / N/A / AI competitor to NVDA / Competition / 2-3%"
+  "Pokémon 30th Celebration ETB / SEALED / $100-116 / 2026-12-05 / eBay/TCGplayer / N/A / N/A / Down from $180+ to ~$110-120 / High volume, stabilizing near floor",
+  "30th Celebration chase singles (Mew ex etc) / SINGLE / Varies $80-7000 / 2026-12 / TCGplayer/eBay / Thousands PSA 10 / Rapidly rising / Declining from peaks / High gem rates, oversupplied",
+  "Vintage WOTC singles / SINGLE / Varies / Ongoing / Indexes / Lower stable / Stable / +15% avg 6mo / Appreciating vs modern",
+  "Modern sealed products / SEALED / ~$110+ ETB / 2026-12 / Market / N/A / N/A / Down from highs / Oversupplied"
 ];
 
-// SUMMARY: Strongest stock candidates: ONDS, APLD, SNDK (high analyst upside in AI/tech); NVDA core. Riskiest options: SNOW and CRM earnings plays due to high implied moves and IV crush risk.
+// SUMMARY: Vintage WOTC-era cards appreciating relative to market; 30th Celebration ETB and modern chase singles oversupplied with rising PSA 10 pops and cooling prices.
